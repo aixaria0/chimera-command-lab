@@ -1,39 +1,32 @@
-# chimera-command-lab
+# CHIMERA Command Lab
 
-An experimental CHIMERA research workspace, identified publicly as a command-lattice lab for classical and quantum research.
+A research console bringing classical and quantum experiments, formal reasoning, and distributed-system visualizations into one workspace. Explore a local quantum statevector, inspect register and ZX diagrams, and follow lattice consensus and ledger views side by side.
 
-## Status and scope
+## Explore the workspace
 
-The retained source tree provides an application scaffold. No command execution capability, physical simulation result, or verified integration is asserted.
+- **Lab:** local statevector composition and a GHZ fidelity visualization.
+- **Formal layer:** a dedicated interface for formal research exercises.
+- **Lattice and ledger:** distributed-system and record views.
+- **Command, research, markets and chat:** supporting pages within the same workspace.
 
-Reviewed source baseline: [`6ee896ba06d9`](https://github.com/aixaria0/chimera-command-lab/tree/6ee896ba06d9728245c112c9dafa9627480ae685). This records the source state before this documentation change.
+The application uses React, TypeScript, TanStack, and Vite, with a server and migration layer.
 
-## Repository structure
+## Code map
 
 | Path | Role |
 | --- | --- |
-| `src/` | Client application source tree |
-| `server/` | Server component source tree |
-| `migrations/` | Database migration files |
-| `public/` | Public-facing application assets |
-| `scripts/` | Project-maintenance scripts |
-| `package.json`, `package-lock.json` | Package definition and locked dependency graph |
-| `vite.config.ts`, `tsconfig.json` | Application build and TypeScript configuration |
+| `src/routes/` | Research and dashboard pages |
+| `src/components/` | Register, ZX, consensus and evidence visualizations |
+| `src/lib/` | Shared application logic |
+| `server/`, `migrations/` | Server and persistence components |
+| `package.json`, `package-lock.json` | Package and dependency manifests |
 
-The root also contains retained project material under `attachments/`, `screenshots/`. Those contents were not evaluated for this overview.
+## Development
 
-## Package-defined script inventory
+Package scripts include `typecheck`, `lint`, `test` and `build:dev`. Validate them in an isolated environment before relying on a build. The standard build also invokes database migration.
 
-The reviewed package declares these script identifiers: `dev`, `build`, `db:migrate`, `build:dev`, `preview`, `preview:restart`, `preview:stop`, `typecheck`, `check:auth`, `test`, `lint`, `format`.
-
-These are existing package metadata, not a runbook or a report of successful execution.
-
-## Verification and limitations
-
-- No GitHub check rollup was present for the reviewed default-branch commit; this is not recorded as a passing verification result.
-- No build, test, application execution, deployment, or scientific validation was performed for this documentation overview.
-- No product, production, or security readiness claim is made by this overview.
+The quantum lab describes itself as local statevector composition. Hardware execution and end-to-end integration are outside the evidence available here. No GitHub CI rollup was recorded at the reviewed source baseline.
 
 ## License
 
-No license file was identified in the reviewed repository root. Consult the repository's applicable licensing terms before reuse or redistribution.
+Consult the applicable repository licensing terms before reuse.
